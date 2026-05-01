@@ -1,0 +1,367 @@
+{
+  "id": "186a781c-ffae-4ad1-90b2-751bc2e3ae66",
+  "version": "2.0",
+  "name": "lab_work3_KB22_Dziubenko",
+  "url": "https://pn.com.ua/ct/1044/",
+  "tests": [{
+    "id": "2135daa8-e477-4144-8e7b-071248bf4acb",
+    "name": "1_01",
+    "commands": [{
+      "id": "67bbd3f0-9bcf-44b2-96a7-a3549ca0bc47",
+      "comment": "",
+      "command": "open",
+      "target": "/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f6fe4ccc-84b5-4a6f-bc5c-18047228149a",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "xpath=//*[contains(text(), 'Жорсткі диски')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e5bcf23d-7afe-4e74-9afe-dd4e9e00f341",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "xpath=//*[contains(text(), 'Kingston')]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "d77063ad-46d6-45ed-87f3-ff7c72cdea6f",
+    "name": "1_02",
+    "commands": [{
+      "id": "6fcac8d0-f20a-4f4a-9f1d-780029f08974",
+      "comment": "",
+      "command": "open",
+      "target": "/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "91017cb6-0dbd-4b62-a4ab-3e06c2ebd714",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=RU",
+      "targets": [
+        ["linkText=RU", "linkText"],
+        ["css=.dropdown-inline > a", "css:finder"],
+        ["xpath=//a[contains(text(),'RU')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/my/set-lang/?lang=ru')]", "xpath:href"],
+        ["xpath=//li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'RU')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "3b91f60c-8123-492e-ad69-6bb3a0cea3ae",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=UA",
+      "targets": [
+        ["linkText=UA", "linkText"],
+        ["css=.dropdown-inline > a", "css:finder"],
+        ["xpath=//a[contains(text(),'UA')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/my/set-lang/?lang=uk')]", "xpath:href"],
+        ["xpath=//li/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'UA')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "49bae18d-bff8-4967-be32-8f60971bc7cf",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "xpath=//*[contains(text(), 'Головна')]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "5c1de8b5-d262-4993-8880-e7280d1e779a",
+    "name": "1_03",
+    "commands": [{
+      "id": "f8e8d882-93c9-495e-adc9-fbf3e4959599",
+      "comment": "",
+      "command": "open",
+      "target": "/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e96ad3b-3214-46c5-90da-acb76fdd9267",
+      "comment": "",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "56535ce5-1abf-4be4-8b99-b04044401eed",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "//li[contains(@class, 'active') and a[text()='1']]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "6b9cfbf9-747b-45a1-9194-c84dcd5c8406",
+    "name": "1_04",
+    "commands": [{
+      "id": "a8609579-0616-416a-8b36-627707952eb7",
+      "comment": "",
+      "command": "open",
+      "target": "https://pn.com.ua/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8eb3ea6f-84a2-4239-8c2b-78adcc302324",
+      "comment": "",
+      "command": "click",
+      "target": "css=.breadcrumb > li:nth-child(1) span",
+      "targets": [
+        ["css=.breadcrumb > li:nth-child(1) span", "css:finder"],
+        ["xpath=//div/ul/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Головна')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "1adf8723-6efa-4347-bc65-79fdb4578ab4",
+    "name": "1_05",
+    "commands": [{
+      "id": "2c787288-4694-41bb-ad55-d2df6f20dd32",
+      "comment": "",
+      "command": "open",
+      "target": "https://pn.com.ua/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "124bc696-6826-472a-b8f5-4c5592810946",
+      "comment": "",
+      "command": "click",
+      "target": "css=.breadcrumb > li:nth-child(1) span",
+      "targets": [
+        ["css=.breadcrumb > li:nth-child(1) span", "css:finder"],
+        ["xpath=//div/ul/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Головна')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "32a2641c-1d1f-4fa7-a724-31481fd962c0",
+      "comment": "",
+      "command": "click",
+      "target": "name=fn",
+      "targets": [
+        ["name=fn", "name"],
+        ["css=.search-text-input", "css:finder"],
+        ["xpath=//input[@name='fn']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6af46152-7256-478e-b23c-2c567f3a4a73",
+      "comment": "",
+      "command": "click",
+      "target": "css=.search-group-submit > input",
+      "targets": [
+        ["css=.search-group-submit > input", "css:finder"],
+        ["xpath=//input[@value='Знайти']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b230892c-2ccd-43f4-8ba9-c65b1526504f",
+      "comment": "",
+      "command": "click",
+      "target": "name=fn",
+      "targets": [
+        ["name=fn", "name"],
+        ["css=.search-text-input", "css:finder"],
+        ["xpath=//input[@name='fn']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5ec9afc-cc25-4b90-aa8c-58b609315cec",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=клавиатура",
+      "targets": [
+        ["linkText=клавиатура", "linkText"],
+        ["css=.search-tips-body .active > a", "css:finder"],
+        ["xpath=//a[contains(text(),'клавиатура')]", "xpath:link"],
+        ["xpath=//form[@id='search']/div[2]/div/ul/li/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/search/?fn=%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B0')]", "xpath:href"],
+        ["xpath=//form/div[2]/div/ul/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'клавиатура')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf50781c-1a1e-4e03-a522-9fed57df7cb9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.search-group-submit > input",
+      "targets": [
+        ["css=.search-group-submit > input", "css:finder"],
+        ["xpath=//input[@value='Знайти']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8d9e6b2b-6fbe-47e0-9920-3afde91e933c",
+      "comment": "",
+      "command": "verifyElementPresent",
+      "target": "//input[@name='fn']",
+      "targets": [],
+      "value": "клавиатура"
+    }]
+  }, {
+    "id": "b680aa31-d5c0-4f21-b8c9-0d306707c0ac",
+    "name": "1_06",
+    "commands": [{
+      "id": "f6df9cb7-cc2b-4fbb-b429-fc82b90f86e4",
+      "comment": "",
+      "command": "open",
+      "target": "https://pn.com.ua/ct/1044/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "fa9a619d-b5ac-4f68-ae23-10ee5eedf546",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=nav li:nth-child(2) > a > span",
+      "targets": [
+        ["css=nav li:nth-child(2) > a > span", "css:finder"],
+        ["xpath=//li[2]/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9b63a632-7d36-483d-9968-c84a838b1634",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=nav li:nth-child(2) > a > span",
+      "targets": [
+        ["css=nav li:nth-child(2) > a > span", "css:finder"],
+        ["xpath=//li[2]/a/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "97f90099-f1b8-4725-9db1-0ab0a7c22d38",
+      "comment": "",
+      "command": "click",
+      "target": "css=.breadcrumb > li:nth-child(1) span",
+      "targets": [
+        ["css=.breadcrumb > li:nth-child(1) span", "css:finder"],
+        ["xpath=//div/ul/li/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Головна')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "629edd94-724b-4a28-a949-b2adc4e4a6ed",
+      "comment": "",
+      "command": "click",
+      "target": "name=fn",
+      "targets": [
+        ["name=fn", "name"],
+        ["css=.search-text-input", "css:finder"],
+        ["xpath=//input[@name='fn']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dbdb1e27-a8c8-4f7b-8604-96eb91e638be",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=клавиатура",
+      "targets": [
+        ["linkText=клавиатура", "linkText"],
+        ["css=.active:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'клавиатура')]", "xpath:link"],
+        ["xpath=//form[@id='search']/div[2]/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/search/?fn=%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B0')]", "xpath:href"],
+        ["xpath=//div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'клавиатура')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "45568a80-6685-4978-b67c-df6e36fa4f23",
+      "comment": "",
+      "command": "click",
+      "target": "css=.icon-40",
+      "targets": [
+        ["css=.icon-40", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "10327c24-e967-4c0f-a768-4f6eb20fed5e",
+      "comment": "",
+      "command": "click",
+      "target": "name=fn",
+      "targets": [
+        ["name=fn", "name"],
+        ["css=.search-text-input", "css:finder"],
+        ["xpath=//input[@name='fn']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f5130274-7761-41a7-8f13-e552778b22be",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=лампа",
+      "targets": [
+        ["linkText=лампа", "linkText"],
+        ["css=.active:nth-child(2) > a", "css:finder"],
+        ["xpath=//a[contains(text(),'лампа')]", "xpath:link"],
+        ["xpath=//form[@id='search']/div[2]/div/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/search/?fn=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0')]", "xpath:href"],
+        ["xpath=//div/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'лампа')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "85c2ea5a-2a11-4671-9068-a0fd51e1b205",
+      "comment": "",
+      "command": "click",
+      "target": "css=.search-group-submit > input",
+      "targets": [
+        ["css=.search-group-submit > input", "css:finder"],
+        ["xpath=//input[@value='Знайти']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e6acbff-69e5-4894-9f38-8cb401cbd4f6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.search-group-submit > input",
+      "targets": [
+        ["css=.search-group-submit > input", "css:finder"],
+        ["xpath=//input[@value='Знайти']", "xpath:attributes"],
+        ["xpath=//form[@id='search']/div/div[4]/input", "xpath:idRelative"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "250c1132-a720-466e-a75d-1300f89ab180",
+      "comment": "",
+      "command": "assertElementNotPresent",
+      "target": "//article[contains(@class, 'item')]//p[contains(@class, 'content-item') and contains(text(), 'клавиатура')]",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "3f67e4c5-041d-42df-9a5b-108ee7955db5",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["2135daa8-e477-4144-8e7b-071248bf4acb"]
+  }],
+  "urls": ["https://pn.com.ua/", "https://pn.com.ua/ct/1044/"],
+  "plugins": []
+}
